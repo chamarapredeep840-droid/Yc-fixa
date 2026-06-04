@@ -1,0 +1,6 @@
+{
+  "name": "FF Pro Sensi Panel",
+  "description": "Premium Free Fire sensitivity companion with GFX booster simulation, custom crosshairs, and Gemini-powered smart HUD/sensi generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
